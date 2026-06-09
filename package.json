@@ -1,0 +1,39 @@
+{
+  "name": "cursor-traffic-light",
+  "displayName": "Cursor Traffic Light",
+  "description": "Detect Cursor AI edit confirmation and trigger red light",
+  "version": "1.0.0",
+  "publisher": "zhangdi005x",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "cursor-traffic-light.enable",
+        "title": "Enable Traffic Light Monitoring"
+      },
+      {
+        "command": "cursor-traffic-light.disable",
+        "title": "Disable Traffic Light Monitoring"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.0.0"
+  }
+}
